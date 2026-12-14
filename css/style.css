@@ -772,3 +772,25 @@ a.album-tag{text-decoration:none;z-index:3}
   .music-art .vinyl{width:200px;margin-top:-100px;left:calc(50% - 28px)}
   .sleeve{left:calc(50% - 178px)}
 }
+
+/* ---------- iPhone fixes ---------- */
+/* Safari shows the page background above the hero and below the footer when you
+   over-scroll, and tints its bars with it. Magenta matches the hero instead of a blank strip. */
+html{background:var(--mag)}
+.nav{padding-left:max(clamp(18px,4vw,40px),env(safe-area-inset-left));padding-right:max(clamp(18px,4vw,40px),env(safe-area-inset-right))}
+@media (max-width:600px){.nav{padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right))}}
+.foot{padding-bottom:calc(22px + env(safe-area-inset-bottom))}
+.quick-fab{left:auto;right:max(16px,env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom))}
+@media (max-width:600px){
+  .foot{padding-bottom:calc(16px + env(safe-area-inset-bottom))}
+  .quick-fab{font-size:13px;padding:10px 14px;box-shadow:3px 3px 0 var(--plum)}
+  /* hero buttons: same width, stacked, no odd half-wrap */
+  .hero-cta{display:grid;grid-template-columns:1fr;gap:10px;max-width:340px}
+  .hero-cta .btn{justify-content:center;width:100%}
+  /* polaroids: no sideways nudge so rows don't overlap */
+  .snaps{gap:22px 16px}
+  .snap.r2,.snap.r4{translate:none}
+  .snap.r1,.snap.r3{rotate:-1.5deg}.snap.r2,.snap.r4{rotate:1.5deg}
+  /* booking steps in one neat row */
+  .steps{gap:6px}
+}
