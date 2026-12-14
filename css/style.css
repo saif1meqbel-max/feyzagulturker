@@ -794,3 +794,10 @@ html{background:var(--mag)}
   /* booking steps in one neat row */
   .steps{gap:6px}
 }
+
+/* ---------- logo mark in the nav ---------- */
+.brand{align-items:center}
+.brand-logo{width:40px;height:40px;border-radius:11px;flex:none;margin-right:.15em;box-shadow:2px 2px 0 var(--plum);transition:transform .3s var(--ease)}
+.brand:hover .brand-logo{transform:rotate(-6deg) scale(1.05)}
+@media (min-width:1101px) and (max-width:1280px){.brand-logo{width:34px;height:34px}}
+@media (max-width:600px){.brand-logo{width:32px;height:32px;border-radius:9px}}
