@@ -157,7 +157,7 @@ const TR = {
   "ENTREPRENEURSHIP": "GİRİŞİMCİLİK",
   "ENTRE\u00adPRENEURSHIP": "GİRİŞİMCİLİK",
   "Startup ideas, innovation, business concepts and turning observations into opportunities.": "Girişim fikirleri, inovasyon, iş konseptleri ve gözlemleri fırsata dönüştürmek.",
-  "04 / Selected projects": "04 / Seçili projeler",
+  "04 / Projects": "04 / Projeler",
   "IDEAS INTO": "FİKİRLERDEN",
   "ACTION.": "EYLEME.",
   "Tap a project to open the case study.": "Detayları görmek için bir projeye dokun.",
