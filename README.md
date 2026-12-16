@@ -1,4 +1,4 @@
-# The World According to Feyzagül
+# Feyzagül Türker portfolio site
 
 A self-contained website. Open `index.html` in a browser, or upload the whole `site` folder to any static host (Netlify, Vercel, GitHub Pages).
 

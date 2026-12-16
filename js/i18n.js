@@ -71,7 +71,6 @@ const TR = {
   "Projects": "Projeler",
   "Fun side": "Eğlenceli taraf",
   "Let's talk": "Konuşalım",
-  "The world according to Feyzagül": "Feyzagül'e göre dünya",
   "HELLO,": "MERHABA,",
   "I'M": "BEN",
   "FEYZAGÜL.": "FEYZAGÜL.",
@@ -279,7 +278,6 @@ const TR = {
   "Write to Feyzagül ✦": "Feyzagül'e yaz ✦",
   "GOOD IDEAS START WITH GOOD CONVERSATIONS ✦": "İYİ FİKİRLER İYİ SOHBETLERLE BAŞLAR ✦",
   "GOOD IDEAS START WITH GOOD CONVERSATIONS.": "İYİ FİKİRLER İYİ SOHBETLERLE BAŞLAR.",
-  "The World According to Feyzagül": "Feyzagül'e Göre Dünya",
   "Back to top ↑": "Başa dön ↑",
   // image descriptions and screen reader labels
   "Feyzagül Türker, back to top": "Feyzagül Türker, başa dön",

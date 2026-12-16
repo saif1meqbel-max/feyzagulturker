@@ -166,7 +166,7 @@ const ASK = [
       o.n.nodeValue = lead + t(o.key) + trail;
     });
     attrNodes.forEach(o => o.el.setAttribute(o.a, t(o.key)));
-    document.title = "Feyzagül Türker | " + t("The World According to Feyzagül");
+    document.title = "Feyzagül Türker";
     document.querySelectorAll("#lang span").forEach(s => s.classList.toggle("on", s.dataset.l === lang));
   };
 
