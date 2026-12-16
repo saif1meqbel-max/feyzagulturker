@@ -136,9 +136,11 @@ const ASK = [
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  // ---- language (English default, Turkish toggle)
-  let lang = "en";
-  try { if (localStorage.getItem("fz-lang") === "tr") lang = "tr"; } catch {}
+  // ---- language: ?lang= in the URL wins, then the visitor's own toggle choice,
+  // then their browser language (Turkish browsers get Turkish, everyone else English)
+  const browserLang = ((navigator.languages && navigator.languages[0]) || navigator.language || "en").toLowerCase();
+  let lang = browserLang.startsWith("tr") ? "tr" : "en";
+  try { const saved = localStorage.getItem("fz-lang"); if (saved === "tr" || saved === "en") lang = saved; } catch {}
   { const q = new URLSearchParams(location.search).get("lang"); if (q === "tr" || q === "en") lang = q; }
   const t = s => (lang === "tr" && TR[s]) || s;
   const ui = k => UI[lang][k];
